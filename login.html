@@ -1,0 +1,33 @@
+ <!-- Login Screen -->
+    <div id="loginScreen" class="screen active">
+        <div class="login-container">
+            <div class="login-card">
+                <h1><i class="fab fa-facebook"></i> SocialNet</h1>
+                <div class="login-form">
+                    <input type="email" id="loginEmail" placeholder="Email" required>
+                    <input type="password" id="loginPassword" placeholder="Password" required>
+                    <button onclick="Auth.login()">Log In</button>
+                </div>
+                <p>New? <span onclick="showRegister()" class="link">Create Account</span></p>
+            </div>
+        </div>
+    </div>
+
+     <!-- Register Screen -->
+    <div id="registerScreen" class="screen">
+        <div class="login-container">
+            <div class="login-card">
+                <h1><i class="fab fa-facebook"></i> Join SocialNet</h1>
+                <div class="login-form">
+                    <input type="text" id="regName" placeholder="Full Name">
+                    <input type="text" id="regUsername" placeholder="Username">
+                    <input type="email" id="regEmail" placeholder="Email">
+                    <input type="password" id="regPassword" placeholder="Password">
+                    <button onclick="Auth.register()">Sign Up</button>
+                </div>
+                <p>Have account? <span onclick="showLogin()" class="link">Log In</span></p>
+
+                 <a href="./main.html" target="_blank"> </a>
+            </div>
+        </div>
+    </div>

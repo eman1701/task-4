@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SocialNet - Pure JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+     <!-- Register Screen -->
+    <div id="registerScreen" class="screen">
+        <div class="login-container">
+            <div class="login-card">
+                <h1><i class="fab fa-facebook"></i> Join SocialNet</h1>
+                <div class="login-form">
+                    <input type="text" id="regName" placeholder="Full Name">
+                    <input type="text" id="regUsername" placeholder="Username">
+                    <input type="email" id="regEmail" placeholder="Email">
+                    <input type="password" id="regPassword" placeholder="Password">
+                    <button onclick="Auth.register()">Sign Up</button>
+                </div>
+                <p>Have account? <span onclick="showLogin()" class="link">Log In</span></p>
+                <a href="./login.html" target="_blank"> </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="posts.js"></script>
+    <script src="friends.js"></script>
+    <script src="ui.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
